@@ -1,0 +1,18 @@
+.page { padding: 16; background-color: #f5f6fa; }
+.title { font-size: 24; font-weight: bold; margin-bottom: 12; }
+.search-box { margin-bottom: 8; }
+.search-field { background-color: white; border-radius: 10; padding: 8 12; font-size: 16; }
+.refresh-button { margin-left: 8; width: 48; height: 48; border-radius: 24; background-color: #263238; color: white; font-size: 22; }
+.error { color: #d32f2f; font-size: 13; margin-bottom: 5; }
+.product-list { margin-top: 8; }
+.list-row { margin-bottom: 8; }
+.product-card { background-color: white; border-radius: 12; padding: 14; margin: 3; }
+.product-info { flex-grow: 1; }
+.product-name { font-size: 18; font-weight: bold; }
+.price { font-size: 15; color: #1976d2; margin-top: 4; }
+.category { font-size: 13; color: #757575; margin-top: 3; }
+.category-button { width: 46; height: 46; border-radius: 23; background-color: #eeeeee; color: #333333; }
+.bottom-actions { margin-top: 8; }
+.primary-button, .secondary-button { margin: 4; border-radius: 10; color: white; }
+.primary-button { background-color: #1976d2; }
+.secondary-button { background-color: #455a64; }

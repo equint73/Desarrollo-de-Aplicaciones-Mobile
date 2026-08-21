@@ -1,0 +1,83 @@
+<ActionBar title="Productos">
+  <ActionItem
+    text="Info"
+    ios.position="right"
+    android.position="actionBar"
+    (tap)="mostrarInfo()">
+  </ActionItem>
+</ActionBar>
+
+<StackLayout class="page">
+  <Label text="Catálogo interactivo" class="title"></Label>
+
+  <GridLayout columns="*,auto" class="search-box">
+    <TextField
+      col="0"
+      hint="Buscar por nombre o categoría"
+      [(ngModel)]="busqueda"
+      appTextoMinimo="2"
+      (textChange)="filtrar()"
+      class="search-field">
+    </TextField>
+
+    <Button
+      col="1"
+      text="↻"
+      class="refresh-button"
+      (tap)="cargarProductos()">
+    </Button>
+  </GridLayout>
+
+  <Label
+    *ngIf="busqueda && busqueda.length < 2"
+    text="Escribe al menos 2 caracteres para buscar."
+    class="error">
+  </Label>
+
+  <ListView
+    [items]="productosFiltrados"
+    separatorColor="#dddddd"
+    (itemTap)="onItemTap($event)"
+    class="product-list">
+
+    <ng-template let-item="item">
+      <GridLayout rows="auto" columns="*" class="list-row">
+        <FlexboxLayout
+          flexDirection="row"
+          justifyContent="space-between"
+          alignItems="center"
+          class="product-card">
+
+          <StackLayout class="product-info">
+            <Label [text]="item.nombre" class="product-name"></Label>
+            <Label [text]="'L. ' + item.precio.toFixed(2)" class="price"></Label>
+            <Label [text]="item.categoria" class="category"></Label>
+          </StackLayout>
+
+          <Button
+            text="⋮"
+            class="category-button"
+            (tap)="cambiarCategoria(item)">
+          </Button>
+        </FlexboxLayout>
+      </GridLayout>
+    </ng-template>
+  </ListView>
+
+  <GridLayout columns="*,*" class="bottom-actions">
+    <Button
+      col="0"
+      text="Actualizar"
+      [isEnabled]="!isRefreshing"
+      (tap)="onRefresh()"
+      class="primary-button">
+    </Button>
+
+    <Button
+      col="1"
+      text="Mantener pulsado"
+      (longPress)="mostrarInfo()"
+      class="secondary-button">
+    </Button>
+  </GridLayout>
+</StackLayout>

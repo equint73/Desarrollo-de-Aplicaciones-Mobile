@@ -1,0 +1,39 @@
+<ActionBar title="Detalle">
+  <NavigationButton text="Atrás" (tap)="volver()"></NavigationButton>
+</ActionBar>
+
+<ScrollView>
+  <StackLayout class="detail-page" *ngIf="producto">
+    <Label
+      text="★"
+      class="favorite-icon"
+      (doubleTap)="onIconDoubleTap()">
+    </Label>
+
+    <Label [text]="producto.nombre" class="detail-title"></Label>
+    <Label [text]="'Categoría: ' + producto.categoria" class="detail-label"></Label>
+    <Label [text]="'Precio: L. ' + producto.precio.toFixed(2)" class="detail-label"></Label>
+    <Label [text]="producto.descripcion" textWrap="true" class="description"></Label>
+
+    <Label text="Editar nombre" class="form-label"></Label>
+
+    <TextField
+      [(ngModel)]="nombreEditado"
+      hint="Nombre del producto"
+      class="edit-field">
+    </TextField>
+
+    <Button
+      text="Guardar cambios"
+      [class.animate-button]="animando"
+      (tap)="guardar()"
+      class="save-button">
+    </Button>
+
+    <Label
+      text="Consejo: haz doble tap sobre ★ para marcarlo como favorito."
+      textWrap="true"
+      class="hint">
+    </Label>
+  </StackLayout>
+</ScrollView>
