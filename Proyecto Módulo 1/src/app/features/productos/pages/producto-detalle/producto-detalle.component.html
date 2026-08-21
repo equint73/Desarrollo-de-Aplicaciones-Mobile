@@ -1,0 +1,25 @@
+<ActionBar title="Detalle del producto"></ActionBar>
+
+<StackLayout class="detalle-page" *ngIf="producto">
+    <Label
+        [text]="producto.nombre"
+        class="detalle-titulo">
+    </Label>
+
+    <Label
+        [text]="'Precio: L. ' + producto.precio"
+        class="detalle-precio">
+    </Label>
+
+    <Label
+        [text]="producto.descripcion"
+        textWrap="true"
+        class="detalle-descripcion">
+    </Label>
+
+    <Button
+        text="Regresar"
+        (tap)="regresar()"
+        class="btn-regresar">
+    </Button>
+</StackLayout>

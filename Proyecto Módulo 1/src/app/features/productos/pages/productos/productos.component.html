@@ -1,0 +1,40 @@
+<ActionBar title="Productos"></ActionBar>
+
+<ScrollView>
+    <StackLayout class="page">
+
+        <Label
+            text="Catálogo de productos"
+            class="titulo">
+        </Label>
+
+        <Label
+            [text]="plataformaAndroid"
+            class="android-mensaje">
+        </Label>
+
+        <!-- Requisito: uso de *ngFor -->
+        <StackLayout
+            *ngFor="let producto of productos"
+            class="producto-card"
+            (tap)="abrirDetalle(producto)">
+
+            <Label
+                [text]="producto.nombre"
+                class="producto-nombre">
+            </Label>
+
+            <Label
+                [text]="'Precio: L. ' + producto.precio"
+                class="producto-precio">
+            </Label>
+
+            <Label
+                [text]="producto.descripcion"
+                class="producto-descripcion">
+            </Label>
+
+        </StackLayout>
+
+    </StackLayout>
+</ScrollView>

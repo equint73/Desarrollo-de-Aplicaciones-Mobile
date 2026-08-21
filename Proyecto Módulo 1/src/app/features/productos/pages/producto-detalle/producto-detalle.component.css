@@ -1,0 +1,23 @@
+.detalle-page {
+    padding: 25;
+}
+
+.detalle-titulo {
+    font-size: 28;
+    font-weight: bold;
+    margin-bottom: 15;
+}
+
+.detalle-precio {
+    font-size: 20;
+    margin-bottom: 15;
+}
+
+.detalle-descripcion {
+    font-size: 17;
+    margin-bottom: 25;
+}
+
+.btn-regresar {
+    margin-top: 15;
+}

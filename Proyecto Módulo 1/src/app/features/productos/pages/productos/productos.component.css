@@ -1,0 +1,48 @@
+.page {
+    padding: 20;
+}
+
+.titulo {
+    font-size: 24;
+    font-weight: bold;
+    margin-bottom: 15;
+}
+
+.producto-card {
+    padding: 15;
+    margin-bottom: 12;
+    border-width: 1;
+    border-color: #cccccc;
+    border-radius: 8;
+    background-color: white;
+}
+
+.producto-nombre {
+    font-size: 20;
+    font-weight: bold;
+}
+
+.producto-precio {
+    font-size: 17;
+    margin-top: 5;
+}
+
+.producto-descripcion {
+    margin-top: 5;
+}
+
+.android-mensaje {
+    margin-bottom: 10;
+}
+
+/* Sobrecarga específica para Android */
+.android .producto-card {
+    elevation: 5;
+    background-color: #f5f5f5;
+}
+
+/* Sobrecarga específica para iOS */
+.ios .producto-card {
+    border-radius: 12;
+    background-color: #fafafa;
+}
