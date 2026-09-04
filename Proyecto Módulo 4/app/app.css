@@ -1,0 +1,15 @@
+Page {
+    background-color: #f5f5f5;
+}
+.title {
+    font-size: 24;
+    font-weight: bold;
+}
+.section {
+    font-size: 18;
+    font-weight: bold;
+    margin-top: 12;
+}
+Button {
+    margin: 4;
+}

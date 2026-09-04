@@ -1,0 +1,36 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd"
+      xmlns:map="@nativescript/google-maps"
+      navigatingTo="onNavigatingTo"
+      class="page">
+    <ActionBar title="Firebase + NativeScript Demo" />
+
+    <ScrollView>
+        <StackLayout padding="16" spacing="12">
+            <Label text="Proyecto de integración móvil" class="title" />
+            <Label text="1. Firebase Cloud Messaging" class="section" />
+            <Label text="Token FCM:" class="label" />
+            <TextView id="tokenLabel" editable="false" text="Obteniendo token..." height="100" />
+
+            <Label text="2. Compartir texto e imagen" class="section" />
+            <Button text="Compartir texto" tap="shareText" />
+            <Button text="Compartir imagen de ejemplo" tap="shareExampleImage" />
+
+            <Label text="3. Cámara" class="section" />
+            <Button text="Tomar fotografía" tap="takePhoto" />
+            <Image id="photoPreview" stretch="aspectFit" height="260" />
+            <Button text="Compartir fotografía tomada" tap="shareCameraPhoto" />
+
+            <Label text="4. Google Maps" class="section" />
+            <map:MapView id="mapView"
+                         height="320"
+                         latitude="14.0723"
+                         longitude="-87.1921"
+                         zoom="12"
+                         mapReady="onMapReady" />
+
+            <Label text="5. Redux" class="section" />
+            <Label id="reduxLabel" text="Contador Redux: 0" />
+            <Button text="Incrementar Redux" tap="incrementRedux" />
+        </StackLayout>
+    </ScrollView>
+</Page>

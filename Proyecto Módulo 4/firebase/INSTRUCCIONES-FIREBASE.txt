@@ -1,0 +1,8 @@
+1. Crear/usar tu proyecto en Firebase Console.
+2. Registrar Android con org.example.fotosocial.
+3. Descargar google-services.json.
+4. Colocarlo en App_Resources/Android/google-services.json.
+5. Instalar/ejecutar la app.
+6. Copiar el token FCM mostrado en la pantalla.
+7. Firebase Console > Messaging > crear/enviar mensaje de prueba > usar el token del dispositivo.
+8. La aplicación muestra un Toast con título y cuerpo cuando recibe el mensaje en primer plano.
